@@ -3,7 +3,7 @@ title:          Fabricio Sanchez
 username:       fabricio
 default:        true
 image:          ../assets/img/fabricio-avatar-black-white.jpeg
-bio:            Principal Architect Lead at Google. Ben’s daddy and Angie’s husband. Crazy about tech, books, cinema, music and tennis. Writter and Podcaster.
+bio:            Chief Customer Architect at Google. Ben’s daddy and Angie’s husband. Crazy about tech, books, cinema, music and tennis. Writter and Podcaster.
 email:          me@fabriciosanchez.com
 website:        https://fabriciosanchez.com
 facebook:       
