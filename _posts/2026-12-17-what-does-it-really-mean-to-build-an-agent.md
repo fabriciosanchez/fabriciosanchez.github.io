@@ -3,7 +3,7 @@ title: "What Does It Really Mean to Build an Agent?"
 categories: [technology, artificial intelligence, architecture, cloud, transformation, spotlight]
 author: fabricio
 hidden: false
-excerpt: "Everyone in every industry right now is talking about agents and the disruption potential those intelligent and autonomous beings have, but very few people is talking about what does it really means to build an agent and not only an API wrapper to a LLM. This article throws some light into that subject."
+excerpt: "Everyone in every industry right now is talking about agents and the disruption potential those intelligent and autonomous digital beings have, but very few people is talking about what does it really mean to build an agent and not only an API wrapper to a LLM. This article throws some light into that subject grounds you around what production-ready agents usually look like."
 tags: featured
 image: ../assets/img/what-does-it-really-mean-to-build-an-agent-header.jpg
 ---
