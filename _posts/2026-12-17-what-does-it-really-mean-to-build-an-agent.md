@@ -5,6 +5,7 @@ date: 2026-12-17
 categories: [technology, artificial intelligence, architecture, cloud, transformation, spotlight]
 author: fabricio
 hidden: false
+excerpt: "Everyone in every industry right now is talking about agents and the disruption potential those intelligent and autonomous beings have, but very few people is talking about what does it really means to build an agent and not only an API wrapper to a LLM. This article throws some light into that subject."
 image: ../assets/img/what-does-it-really-mean-to-build-an-agent-header.jpg
 ---
 
