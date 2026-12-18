@@ -1,7 +1,5 @@
 ---
-layout: post
 title: "What Does It Really Mean to Build an Agent?"
-date: 2026-12-17
 categories: [technology, artificial intelligence, architecture, cloud, transformation, spotlight]
 author: fabricio
 hidden: false
