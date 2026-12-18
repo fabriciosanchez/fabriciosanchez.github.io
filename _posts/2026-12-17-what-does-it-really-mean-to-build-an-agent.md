@@ -3,8 +3,9 @@ layout: post
 title: "What Does It Really Mean to Build an Agent?"
 date: 2026-12-17
 categories: [technology, artificial intelligence, architecture, cloud, transformation, spotlight]
-author: fabricio-sanchez
-image: /assets/img/what-does-it-really-mean-to-build-an-agent-header.jpg
+author: fabricio
+hidden: false
+image: ../assets/img/what-does-it-really-mean-to-build-an-agent-header.jpg
 ---
 
 ![What Does It Really Mean to Build an Agent?](./assets/img/what-does-it-really-mean-to-build-an-agent-header.jpg)
