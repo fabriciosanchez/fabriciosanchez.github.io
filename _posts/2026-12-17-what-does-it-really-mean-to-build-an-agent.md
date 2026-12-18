@@ -8,8 +8,6 @@ tags: featured
 image: ../assets/img/what-does-it-really-mean-to-build-an-agent-header.jpg
 ---
 
-![What Does It Really Mean to Build an Agent?](./assets/img/what-does-it-really-mean-to-build-an-agent-header.jpg)
-
 Over the past twelve months, I have sat in dozens of executive briefings and architecture reviews where someone opens a slide deck, smiles proudly, and says: *"Look, we built an AI agent!"*
 
 Then we open the repository.
@@ -30,7 +28,7 @@ Because those projects are not failing because the underlying foundation models 
 
 In earlier posts here on the blog, I wrote about [how agentic workflows are reshaping education](/agentic-education/) and [the strategic dilemma CTOs face when introducing probabilistic workloads into deterministic cloud environments](/the-ctos-dilemma-keeping-the-cloud-alive-while-building-the-autonomous-future/). Today, I want to go a layer deeper and open up the engineering hood. What does it *really* mean to build an autonomous agent capable of solving messy, real-life business problems? What are the core architectural constructs sitting underneath the surface, how do they shape **performance**, **cost efficiency**, and **security**, and just as importantly: what new failure modes do they introduce when you actually run them in production?
 
-Let’s unpack this honestly.
+Let’s unpack this.
 
 ## Beyond the Prompt Wrapper: The Iceberg Beneath a Real Agent
 
@@ -52,7 +50,7 @@ Now pause and ask yourself: how long would a fifty-line prompt wrapper survive i
 
 To pull off real business work like that reliably, you need a deliberate, multi-layered distributed architecture. Figure 1 lays out the macro anatomy of what a production-grade agent looks like under the hood.
 
-![Anatomy of a Production AI Agent Architecture](./assets/img/agent-production-architecture.jpg)
+![Anatomy of a Production AI Agent Architecture](../assets/img/agent-production-architecture.jpg)
 
 **Figure 1.** Anatomy of a production AI agent: moving past simple prompt wrappers into a structured runtime harness, multi-layer memory stack, isolated execution sandbox, governed tool gateway, extensibility and plugin layer, and continuous control plane.
 
