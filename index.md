@@ -17,7 +17,7 @@ layout: full
 {% include section-latest.html title="Latest Articles" limit="4" more="More Articles" %}
 
 
-{% include section-ad.html title="Advertisement" image="../assets/img/advertising-cloud-casters.gif" url="https://cloudcasters.io" blank="true" %}
+{% include section-ad.html title="Advertisement" image="../assets/img/advertising-cloud-casters.gif" url="https://cloudcasters.org" blank="true" %}
 
 <!-- {% include section-authors.html title="Our Contributors" %} -->
 
