@@ -204,6 +204,6 @@ Get those fundamentals right (and adopt them at the pace your actual workload ju
 
 ## What's next?
 
-The next series of posts will be about building a sample agent from scratch following the principlaes discussed in this article. The invitatiom to stay tuned and follow the blog closely is there :-)
+The next series of posts will be about building a sample agent from scratch following the principles discussed in this article. The invitatiom to stay tuned and follow the blog closely is there :-)
 
 See you soon!
