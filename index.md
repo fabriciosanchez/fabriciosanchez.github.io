@@ -2,7 +2,7 @@
 layout: full
 ---
 
-{% include section-ad.html image="banner-fabricio-office-hours-animated-v1.gif" alt="Join me at Fabricio Office Hours on YouTube" width="" url="https://www.youtube.com/channel/UC6il5eEbwInXJ8X3Ip7QMQw" blank="true" %}
+{% include section-ad.html image="banner-cloud-casters-animated-v1.gif" alt="Explore the new Cloud Casters website at cloudcasters.org" width="" url="https://cloudcasters.org" blank="true" %}
 
 
 {% include section-featured.html title="Featured Content" %}
